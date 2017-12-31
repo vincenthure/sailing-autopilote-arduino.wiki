@@ -1,7 +1,7 @@
 Welcome to the sailing-autopilote-arduino wiki!
 
 The purpose of this project is to make a DIY autopilot for sailing boat.
-Hardware : 
+### Hardware : 
 * 2 arduino mini
 * 1 IMU BNO 055
 * 1 DC Motor driver
@@ -20,6 +20,8 @@ Hardware :
 * get information from IMU
 * get paramters from Arduino 1
 * compute PID asservissement
-* send 
+* send data to Motor driver
+
+
 
  
