@@ -13,9 +13,9 @@ The purpose of this project is to make a DIY autopilot for sailing boat.
 * send parameters to the second arduino
 
 ### Arduino No 2 is dedicated to
-* calibrate the IMU
+* calibrate the IMU (BNO055)
 * save/recall calibrating informations to Eprom
-* get information from IMU
+* get euler angle from IMU
 * get paramters from Arduino 1
 * compute PID asservissement
 * send data to Motor driver
