@@ -8,9 +8,9 @@ The purpose of this project is to make a DIY autopilot for sailing boat.
 
 ### Arduino No 1 is dedicated to
 * manage menu
-* detect action on button
-* print information on LCD
-* send parameters to the second arduino
+* detect action on button ( pin 5,6,7,8,9 )
+* print information on LCD via I2C (pin 4 and 5)
+* send parameters to the second arduino via Serial connection (pin rx et tx)
 
 ### Arduino No 2 is dedicated to
 * calibrate the IMU (BNO055)
@@ -20,7 +20,7 @@ The purpose of this project is to make a DIY autopilot for sailing boat.
 * compute PID asservissement
 * send data to Motor driver
 
-### BNO055
+### IMU BNO055
 It is a 3D magnetometer, 3D gyroscope and 3D accelerometer.
 It as internal processeur who can compute in reel time the data of the capteur to produce euler angle.
 It communicate with Arduino 2 via I2C
