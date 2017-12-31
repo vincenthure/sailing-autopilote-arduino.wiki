@@ -2,7 +2,7 @@ The purpose of this project is to make a DIY autopilot for sailing boat.
 ### Hardware : 
 * 2 arduino mini
 * 1 IMU BNO 055
-* 1 DC Motor driver
+* 1 DC Motor driver MD10C R3
 * 1 Liquidcrystal LCD (20x4) I2C
 * 5 buttons
 
@@ -25,6 +25,10 @@ It is a 3D magnetometer, 3D gyroscope and 3D accelerometer.
 It as internal processeur who can compute in reel time the data of the capteur to produce euler angle.
 It communicate with Arduino 2 via I2C
 
-
+### DC Motor driver MD10C R3
+It can drive Motor up to 13A.
+This means around 150 watts Motor.
+It as two input : pwm ( level from 0 to 100% ) and reverse 
+So it pull and push the helm of the boat with variable power.
 
  
