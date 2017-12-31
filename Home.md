@@ -22,7 +22,7 @@ The purpose of this project is to make a DIY autopilot for sailing boat.
 
 ### BNO055
 It is a 3D magnetometer, 3D gyroscope and 3D accelerometer.
-It a internal processeur who can compute in reel time the data of the capteur to produce euler angle.
+It as internal processeur who can compute in reel time the data of the capteur to produce euler angle.
 It communicate with Arduino 2 via I2C
 
 
