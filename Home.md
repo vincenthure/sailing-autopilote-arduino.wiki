@@ -23,7 +23,7 @@ for better portabilty I have integred this libraries in the folder
 * calibrate the IMU (BNO055)
 * save/recall calibrating informations to Eprom
 * get euler angle from IMU
-* get paramters from Arduino 1
+* get parameters from Arduino 1
 * compute PID asservissement
 * send data to Motor driver
 
