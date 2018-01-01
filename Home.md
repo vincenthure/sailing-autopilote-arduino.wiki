@@ -10,6 +10,7 @@ The purpose of this project is to make a DIY autopilot for sailing boat.
 * Adafruit_BNO055
 * Adafruit_Sensor
 * LiquidCrystal_I2C
+
 for better portabilty I have integred this libraries in the folder
 
 ### Arduino No 1 (menu) is dedicated to
