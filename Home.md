@@ -5,14 +5,20 @@ The purpose of this project is to make a DIY autopilot for sailing boat.
 * 1 DC Motor driver MD10C R3
 * 1 Liquidcrystal LCD (20x4) I2C
 * 5 buttons
+### Software library
+* PID_V1
+* Adafruit_BNO055
+* Adafruit_Sensor
+* LiquidCrystal_I2C
+for better portabilty I have integred this libraries in the folder
 
-### Arduino No 1 is dedicated to
+### Arduino No 1 (menu) is dedicated to
 * manage menu
 * detect action on button ( pin 5,6,7,8,9 )
 * print information on LCD via I2C (pin 4 and 5)
 * send parameters to the second arduino via Serial connection (pin rx et tx)
 
-### Arduino No 2 is dedicated to
+### Arduino No 2 ( asservissement ) is dedicated to
 * calibrate the IMU (BNO055)
 * save/recall calibrating informations to Eprom
 * get euler angle from IMU
@@ -29,6 +35,6 @@ It communicate with Arduino 2 via I2C
 It can drive Motor up to 13A.
 This means around 150 watts Motor.
 It as two input : pwm ( level from 0 to 100% ) and reverse 
-So it pull and push the helm of the boat with variable power.
+So it can pull and push the helm of the boat with variable power.
 
  
